@@ -1,0 +1,2335 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════════════════════════════════════════════════
+       GOOGLE SEARCH CONSOLE & SEO
+  ═══════════════════════════════════════════════════════════ -->
+  <meta name="google-site-verification" content="IOpuirRnTNp-rDQR9Rh2N7lw1uO-E6A8PjEaRIwCqR4" />
+  <title>Miraj Ud Din — AI Researcher &amp; Machine Learning Engineer | Portfolio</title>
+  <meta name="description" content="Academic & Research Portfolio of Miraj Ud Din — AI Researcher specialising in Computer Vision, Deep Learning, Medical Imaging, Explainable AI (XAI), and Data Science. Candidate for Master's Scholarship." />
+  <meta name="keywords" content="Miraj Ud Din, AI Researcher, Computer Vision, Deep Learning, Machine Learning, Brain Tumor Segmentation, YOLO, Grad-CAM, Explainable AI, Optuna, Streamlit, University of Agriculture Peshawar, Master Scholarship Portfolio" />
+  <meta name="author" content="Miraj Ud Din" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+
+  <link rel="canonical" href="https://miraj-ud-din-portfolio.vercel.app/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Miraj Ud Din — AI Researcher &amp; Machine Learning Engineer" />
+  <meta property="og:description" content="Explore research publications in PLOS ONE &amp; JCS, deployed computer vision and explainable AI projects, and verified scholarship credentials of Miraj Ud Din." />
+  <meta property="og:url" content="https://miraj-ud-din-portfolio.vercel.app/" />
+  <meta property="og:site_name" content="Miraj Ud Din Portfolio" />
+  <meta property="og:image" content="images/profile.png" />
+
+  <meta name="theme-color" content="#09090f" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+
+  <!-- Fonts: Syne (Headings) + DM Sans (Body) + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons: Font Awesome 6 & Devicons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+
+  <!-- Schema.org Rich Snippet -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Miraj Ud Din",
+    "jobTitle": "Artificial Intelligence Researcher & Engineer",
+    "url": "https://miraj-ud-din-portfolio.vercel.app/",
+    "image": "images/profile.png",
+    "email": "mailto:mirajuddin1357@gmail.com",
+    "alumniOf": "The University of Agriculture, Peshawar",
+    "knowsAbout": [
+      "Computer Vision", "Medical Image Segmentation", "Deep Learning",
+      "Explainable AI", "YOLO Architectures", "Machine Learning", "Data Science"
+    ]
+  }
+  </script>
+
+  <style>
+    /* ══════════════════════════════════════════════════
+       1. DESIGN TOKENS & RESET
+    ══════════════════════════════════════════════════ */
+    :root {
+      --accent-1: #00f5c4;   /* Mint-Teal */
+      --accent-2: #7b5ea7;   /* Violet */
+      --accent-3: #ff6b6b;   /* Coral */
+      --accent-4: #ffd166;   /* Amber */
+      --accent-blue: #3a86ff;/* Blue */
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 24px;
+      --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      --font-head: 'Syne', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg-root:   #09090f;
+      --bg-panel:  #11111a;
+      --bg-card:   #151622;
+      --bg-card-hover: #1b1c2b;
+      --bg-glass:  rgba(21, 22, 34, 0.85);
+      --border:    rgba(255, 255, 255, 0.08);
+      --border-bright: rgba(0, 245, 196, 0.35);
+      --text-main: #f0f0f8;
+      --text-sub:  #9596af;
+      --text-muted:#62637a;
+      --nav-bg:    rgba(9, 9, 15, 0.88);
+      --tag-bg:    rgba(0, 245, 196, 0.12);
+      --tag-color: var(--accent-1);
+      --shadow-card: 0 10px 30px rgba(0,0,0,0.4);
+      --shadow-hover: 0 20px 50px rgba(0,245,196,0.12);
+    }
+
+    [data-theme="light"] {
+      --bg-root:   #f6f7fc;
+      --bg-panel:  #ffffff;
+      --bg-card:   #ffffff;
+      --bg-card-hover: #fcfcff;
+      --bg-glass:  rgba(255, 255, 255, 0.92);
+      --border:    rgba(0, 0, 0, 0.08);
+      --border-bright: rgba(0, 166, 136, 0.4);
+      --text-main: #0c0d17;
+      --text-sub:  #53556d;
+      --text-muted:#8c8fa8;
+      --nav-bg:    rgba(246, 247, 252, 0.92);
+      --tag-bg:    rgba(0, 166, 136, 0.1);
+      --tag-color: #00997d;
+      --shadow-card: 0 10px 30px rgba(0,0,0,0.06);
+      --shadow-hover: 0 20px 45px rgba(0,0,0,0.12);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      background: var(--bg-root);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.65;
+      overflow-x: hidden;
+      transition: background var(--transition), color var(--transition);
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    ul { list-style: none; }
+    button { font-family: inherit; border: none; background: none; cursor: pointer; }
+
+    /* Custom Cursor */
+    #cursor-dot {
+      position: fixed; top: 0; left: 0; z-index: 99999;
+      width: 8px; height: 8px; background: var(--accent-1);
+      border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%);
+      transition: width 0.15s, height 0.15s;
+    }
+    #cursor-ring {
+      position: fixed; top: 0; left: 0; z-index: 99998;
+      width: 34px; height: 34px; border: 2px solid var(--accent-1);
+      border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%);
+      opacity: 0.45; transition: width 0.3s, height 0.3s, opacity 0.3s, border-color 0.3s;
+    }
+    body:has(a:hover) #cursor-ring,
+    body:has(button:hover) #cursor-ring,
+    body:has(.cert-card:hover) #cursor-ring {
+      width: 48px; height: 48px; opacity: 0.85; border-color: var(--accent-1);
+    }
+
+    /* Background Canvas */
+    #neural-canvas {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      z-index: 0; pointer-events: none; opacity: 0.38;
+    }
+
+    /* Navigation */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: var(--nav-bg); backdrop-filter: blur(20px) saturate(1.5);
+      border-bottom: 1px solid var(--border); padding: 0 5vw;
+      display: flex; align-items: center; justify-content: space-between; height: 70px;
+    }
+    .nav-logo {
+      font-family: var(--font-head); font-size: 1.3rem; font-weight: 800;
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .nav-logo .pulse-dot {
+      width: 8px; height: 8px; border-radius: 50%; background: var(--accent-1);
+      box-shadow: 0 0 12px var(--accent-1); animation: pulse 2s infinite;
+    }
+    .nav-links { display: flex; gap: 1.8rem; align-items: center; }
+    .nav-links a {
+      font-size: 0.84rem; font-weight: 600; color: var(--text-sub);
+      text-transform: uppercase; letter-spacing: 0.04em; position: relative;
+      transition: color var(--transition);
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--text-main); }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px;
+      background: var(--accent-1); transition: width var(--transition); border-radius: 2px;
+    }
+    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+    #theme-toggle {
+      width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--border);
+      background: var(--bg-card); color: var(--text-main); display: flex; align-items: center;
+      justify-content: center; font-size: 1rem; transition: transform 0.3s, border-color var(--transition);
+    }
+    #theme-toggle:hover { transform: rotate(20deg) scale(1.08); border-color: var(--accent-1); }
+
+    #hamburger { display: none; flex-direction: column; gap: 5px; padding: 6px; }
+    #hamburger span { display: block; width: 24px; height: 2px; background: var(--text-main); border-radius: 2px; }
+
+    .mobile-menu {
+      display: none; position: fixed; top: 70px; left: 0; right: 0;
+      background: var(--nav-bg); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border);
+      flex-direction: column; z-index: 999;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      padding: 1rem 6vw; font-size: 0.95rem; font-weight: 600; color: var(--text-sub);
+      border-bottom: 1px solid var(--border);
+    }
+    .mobile-menu a:hover { color: var(--accent-1); padding-left: calc(6vw + 8px); }
+
+    /* Layout & Section Containers */
+    .container {
+      position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 0 5vw;
+    }
+    section { padding: 100px 0; }
+    .section-label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.15em;
+      text-transform: uppercase; color: var(--accent-1); margin-bottom: 0.6rem;
+    }
+    .section-title {
+      font-family: var(--font-head); font-size: clamp(2rem, 3.8vw, 3rem);
+      font-weight: 800; line-height: 1.15; letter-spacing: -0.025em; margin-bottom: 0.5rem;
+    }
+    .section-sub {
+      color: var(--text-sub); font-size: 1.05rem; max-width: 650px; margin-bottom: 3.2rem;
+    }
+    .divider {
+      width: 52px; height: 3px; background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+      border-radius: 3px; margin: 0.8rem 0 2rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 12px 26px; border-radius: 100px; font-weight: 700; font-size: 0.88rem;
+      transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(0,0,0,0.25); }
+    .btn-primary { background: linear-gradient(135deg, var(--accent-1), #00c9a7); color: #080911; }
+    .btn-secondary { background: linear-gradient(135deg, var(--accent-2), #593988); color: #ffffff; }
+    .btn-outline { border: 1.5px solid var(--border); color: var(--text-main); background: var(--bg-card); }
+    .btn-outline:hover { border-color: var(--accent-1); color: var(--accent-1); }
+
+    /* ══════════════════════════════════════════════════
+       2. HERO SECTION
+    ══════════════════════════════════════════════════ */
+    #hero {
+      min-height: 100vh; display: flex; align-items: center; padding-top: 85px; position: relative;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 4rem; align-items: center; width: 100%;
+    }
+    .hero-badge-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 1.3rem; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--tag-bg); color: var(--tag-color);
+      border: 1px solid rgba(0, 245, 196, 0.25); padding: 6px 16px; border-radius: 100px;
+      font-size: 0.77rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+    }
+    .hero-badge.scholarship {
+      background: rgba(123, 94, 167, 0.18); color: #d3b4ff; border-color: rgba(123, 94, 167, 0.35);
+    }
+    .hero-name {
+      font-family: var(--font-head); font-size: clamp(2.8rem, 5.2vw, 4.6rem);
+      font-weight: 800; line-height: 1.05; letter-spacing: -0.04em; margin-bottom: 0.8rem;
+    }
+    .hero-name span {
+      background: linear-gradient(135deg, var(--accent-1) 10%, #7b5ea7 60%, var(--accent-3) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-title {
+      font-size: 1.25rem; font-weight: 500; color: var(--text-sub); margin-bottom: 1.2rem;
+    }
+    .hero-title b { color: var(--accent-1); font-weight: 700; }
+    .hero-desc {
+      color: var(--text-sub); font-size: 1.02rem; line-height: 1.75; max-width: 580px; margin-bottom: 2rem;
+    }
+    .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+    .hero-social { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+    .social-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 7px 14px; border-radius: 100px; background: var(--bg-card);
+      border: 1px solid var(--border); font-size: 0.8rem; font-weight: 600; color: var(--text-sub);
+      transition: border-color var(--transition), color var(--transition), transform 0.2s;
+    }
+    .social-pill:hover { border-color: var(--accent-1); color: var(--accent-1); transform: translateY(-2px); }
+
+    /* Hero Photo & Floating Stats */
+    .hero-card { position: relative; }
+    .hero-photo-wrap {
+      border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4/5;
+      background: linear-gradient(135deg, #161726, #211d33);
+      border: 1px solid var(--border); box-shadow: var(--shadow-card);
+      position: relative;
+    }
+    .hero-photo-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .float-stat {
+      position: absolute; background: var(--bg-glass); backdrop-filter: blur(14px);
+      border: 1px solid var(--border); border-radius: var(--radius-md); padding: 12px 18px;
+      display: flex; align-items: center; gap: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      white-space: nowrap; z-index: 2;
+    }
+    .float-stat .stat-icon {
+      width: 38px; height: 38px; border-radius: 8px; display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+    }
+    .float-stat .stat-num { font-family: var(--font-head); font-size: 1.25rem; font-weight: 800; line-height: 1; }
+    .float-stat .stat-lbl { font-size: 0.72rem; color: var(--text-sub); font-weight: 500; }
+    .fs-1 { bottom: -20px; left: -25px; animation: float1 4s ease-in-out infinite; }
+    .fs-2 { top: 20px; right: -25px; animation: float2 5s ease-in-out infinite; }
+    .fs-3 { bottom: 95px; right: -20px; animation: float1 4.5s ease-in-out infinite 1s; }
+
+    /* ══════════════════════════════════════════════════
+       3. ABOUT & SCHOLARSHIP ASPIRATIONS
+    ══════════════════════════════════════════════════ */
+    #about { background: var(--bg-panel); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5rem; align-items: center; }
+    .about-highlight-box {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      padding: 2.2rem; position: relative; overflow: hidden;
+    }
+    .about-highlight-box::before {
+      content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%;
+      background: linear-gradient(180deg, var(--accent-1), var(--accent-2));
+    }
+    .scholarship-badge-header {
+      display: flex; align-items: center; gap: 10px; margin-bottom: 1.2rem;
+      font-family: var(--font-head); font-weight: 800; font-size: 1.15rem; color: var(--accent-1);
+    }
+    .about-tag-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1.5rem; }
+    .about-tag {
+      padding: 5px 14px; border-radius: 100px; background: var(--tag-bg); color: var(--tag-color);
+      font-size: 0.76rem; font-weight: 700; border: 1px solid rgba(0,245,196,0.18);
+    }
+    .info-chips-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 1.5rem; }
+    .info-chip {
+      padding: 10px 14px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm);
+      font-size: 0.82rem; color: var(--text-sub); display: flex; align-items: center; gap: 8px;
+    }
+    .info-chip i { color: var(--accent-1); font-size: 0.9rem; }
+
+    /* ══════════════════════════════════════════════════
+       4. PUBLICATIONS & RESEARCH
+    ══════════════════════════════════════════════════ */
+    .pub-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      overflow: hidden; display: flex; margin-bottom: 2rem; transition: transform var(--transition), box-shadow var(--transition);
+      position: relative;
+    }
+    .pub-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); border-color: var(--border-bright); }
+    .pub-img-col {
+      width: 320px; flex-shrink: 0; background: #0c0d17; display: flex; align-items: center;
+      justify-content: center; border-right: 1px solid var(--border); padding: 1.2rem;
+    }
+    .pub-img-col img { width: 100%; height: 100%; object-fit: contain; }
+    .pub-body { padding: 2.2rem; flex: 1; display: flex; flex-direction: column; }
+    .pub-status-badge {
+      display: inline-flex; align-items: center; gap: 7px; padding: 4px 13px; border-radius: 100px;
+      font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      margin-bottom: 0.9rem; width: fit-content;
+    }
+    .status-review { background: rgba(255, 209, 102, 0.14); color: var(--accent-4); border: 1px solid rgba(255,209,102,0.3); }
+    .status-prep { background: rgba(58, 134, 255, 0.14); color: #70a6ff; border: 1px solid rgba(58, 134, 255, 0.3); }
+    .pub-title {
+      font-family: var(--font-head); font-size: 1.25rem; font-weight: 700; line-height: 1.4; margin-bottom: 0.8rem;
+    }
+    .pub-authors { font-size: 0.88rem; color: var(--text-sub); margin-bottom: 0.8rem; }
+    .pub-authors b { color: var(--accent-1); }
+    .pub-meta { display: flex; flex-wrap: wrap; gap: 1.2rem; font-size: 0.82rem; color: var(--text-muted); margin-bottom: 1rem; }
+    .pub-meta span { display: flex; align-items: center; gap: 6px; }
+    .pub-meta i { color: var(--accent-1); }
+    .pub-desc { font-size: 0.88rem; color: var(--text-sub); line-height: 1.65; margin-bottom: 1.2rem; }
+    .pub-links { display: flex; gap: 12px; margin-top: auto; }
+
+    /* ══════════════════════════════════════════════════
+       5. PROJECTS SECTION
+    ══════════════════════════════════════════════════ */
+    #projects { background: var(--bg-panel); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+    .project-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      overflow: hidden; display: flex; flex-direction: column; transition: transform var(--transition), box-shadow var(--transition);
+      position: relative;
+    }
+    .project-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--accent-1), var(--accent-2), var(--accent-3));
+    }
+    .project-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); border-color: var(--border-bright); }
+    .proj-img-wrap { position: relative; aspect-ratio: 16/9; background: #0c0d17; overflow: hidden; }
+    .proj-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+    .project-card:hover .proj-img-wrap img { transform: scale(1.04); }
+    .proj-badge {
+      position: absolute; top: 12px; left: 12px; background: var(--accent-1); color: #080911;
+      font-size: 0.7rem; font-weight: 800; padding: 4px 12px; border-radius: 100px; text-transform: uppercase;
+    }
+    .proj-badge.prep { background: #3a86ff; color: #fff; }
+    .proj-links-float { position: absolute; top: 12px; right: 12px; display: flex; gap: 8px; }
+    .proj-link-btn {
+      width: 34px; height: 34px; border-radius: 50%; background: var(--bg-glass);
+      backdrop-filter: blur(8px); border: 1px solid var(--border); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-size: 0.82rem;
+      transition: background 0.2s, color 0.2s;
+    }
+    .proj-link-btn:hover { background: var(--accent-1); color: #080911; }
+    .proj-body { padding: 1.8rem; flex: 1; display: flex; flex-direction: column; gap: 0.8rem; }
+    .proj-title { font-family: var(--font-head); font-size: 1.2rem; font-weight: 700; line-height: 1.35; }
+    .proj-title small { display: block; font-size: 0.82rem; font-weight: 500; color: var(--text-sub); margin-top: 3px; }
+    .proj-desc { color: var(--text-sub); font-size: 0.88rem; line-height: 1.65; }
+    .proj-metric { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 0.4rem 0; }
+    .metric-chip {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 0.78rem; font-weight: 700;
+      color: var(--accent-1); background: rgba(0, 245, 196, 0.08); padding: 5px 11px; border-radius: 6px;
+    }
+    .proj-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 0.8rem; }
+    .proj-tag {
+      padding: 3px 10px; border-radius: 4px; background: var(--tag-bg); color: var(--tag-color);
+      font-size: 0.72rem; font-weight: 600;
+    }
+    .proj-footer {
+      padding: 1rem 1.8rem; border-top: 1px solid var(--border); display: flex; gap: 1.4rem;
+    }
+    .proj-footer a {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 0.84rem; font-weight: 600;
+      color: var(--text-sub); transition: color var(--transition);
+    }
+    .proj-footer a:hover { color: var(--accent-1); }
+
+    /* ══════════════════════════════════════════════════
+       6. EXPERIENCE SECTION
+    ══════════════════════════════════════════════════ */
+    .timeline { position: relative; padding-left: 2rem; margin-top: 1.5rem; }
+    .timeline::before {
+      content: ''; position: absolute; top: 0; bottom: 0; left: 7px; width: 2px;
+      background: linear-gradient(180deg, var(--accent-1), var(--accent-2), transparent);
+    }
+    .timeline-item { position: relative; margin-bottom: 2.8rem; }
+    .timeline-dot {
+      position: absolute; left: -2rem; top: 6px; width: 16px; height: 16px; border-radius: 50%;
+      background: var(--bg-root); border: 3px solid var(--accent-1);
+    }
+    .exp-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 1.8rem; transition: transform var(--transition);
+    }
+    .exp-card:hover { transform: translateX(5px); border-color: var(--border-bright); }
+    .exp-header {
+      display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px;
+      margin-bottom: 0.6rem;
+    }
+    .exp-role { font-family: var(--font-head); font-size: 1.2rem; font-weight: 700; color: var(--text-main); }
+    .exp-company { color: var(--accent-1); font-weight: 600; font-size: 0.95rem; }
+    .exp-date {
+      font-size: 0.78rem; font-weight: 700; background: var(--tag-bg); color: var(--tag-color);
+      padding: 4px 12px; border-radius: 100px;
+    }
+    .exp-bullets { list-style: disc; margin-left: 1.2rem; margin-top: 0.8rem; color: var(--text-sub); font-size: 0.88rem; }
+    .exp-bullets li { margin-bottom: 0.5rem; line-height: 1.6; }
+
+    /* ══════════════════════════════════════════════════
+       7. EDUCATION & SCHOLARSHIP CREDENTIALS
+    ══════════════════════════════════════════════════ */
+    .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2.5rem; }
+    .edu-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .edu-banner { height: 160px; position: relative; overflow: hidden; }
+    .edu-banner img { width: 100%; height: 100%; object-fit: cover; }
+    .edu-banner-overlay {
+      position: absolute; inset: 0; background: linear-gradient(to top, rgba(9,9,15,0.9), transparent 60%);
+      display: flex; align-items: flex-end; padding: 1.2rem 1.6rem;
+    }
+    .edu-banner-title { font-family: var(--font-head); font-weight: 800; font-size: 1.3rem; color: #fff; }
+    .edu-content { padding: 1.8rem; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+    .edu-deg { font-family: var(--font-head); font-size: 1.25rem; font-weight: 700; margin-bottom: 4px; }
+    .edu-inst { color: var(--accent-1); font-weight: 600; font-size: 0.9rem; margin-bottom: 2px; }
+    .edu-dept { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; }
+    .cgpa-box {
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2)); border-radius: var(--radius-md);
+      padding: 1.2rem 1.6rem; text-align: center; color: #080911; min-width: 120px;
+    }
+    .cgpa-val { font-family: var(--font-head); font-size: 2rem; font-weight: 800; line-height: 1; }
+    .cgpa-lbl { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.85; }
+
+    /* Scholarship Dossier Cards */
+    .dossier-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .dossier-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;
+      position: relative; overflow: hidden; transition: transform var(--transition), border-color var(--transition);
+    }
+    .dossier-card:hover { transform: translateY(-4px); border-color: var(--accent-1); }
+    .dossier-icon {
+      width: 44px; height: 44px; border-radius: 10px; background: rgba(0,245,196,0.12);
+      color: var(--accent-1); display: flex; align-items: center; justify-content: center; font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+    .dossier-name { font-family: var(--font-head); font-weight: 700; font-size: 1rem; margin-bottom: 0.4rem; }
+    .dossier-sub { font-size: 0.82rem; color: var(--text-sub); line-height: 1.5; margin-bottom: 1rem; }
+    .dossier-link {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; font-weight: 700;
+      color: var(--accent-1); cursor: pointer;
+    }
+
+    /* ══════════════════════════════════════════════════
+       8. SKILLS SECTION
+    ══════════════════════════════════════════════════ */
+    .skills-category-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-bottom: 2rem; }
+    .skill-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 1.8rem; transition: transform var(--transition);
+    }
+    .skill-card:hover { transform: translateY(-3px); border-color: var(--border-bright); }
+    .skill-card-title {
+      font-family: var(--font-head); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--accent-1); margin-bottom: 1.2rem; display: flex; align-items: center; gap: 8px;
+    }
+    .skill-bar-item { margin-bottom: 1rem; }
+    .skill-bar-hdr { display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 5px; }
+    .skill-bar-hdr span { font-size: 0.78rem; color: var(--text-muted); font-family: var(--font-mono); }
+    .skill-track { height: 6px; background: rgba(255,255,255,0.06); border-radius: 6px; overflow: hidden; }
+    .skill-fill {
+      height: 100%; border-radius: 6px; background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+      width: 0; transition: width 1.2s ease;
+    }
+    .chips-wall { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tech-pill {
+      display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px; border-radius: var(--radius-sm);
+      background: var(--bg-card); border: 1px solid var(--border); font-size: 0.8rem; font-weight: 600;
+      color: var(--text-sub); transition: border-color var(--transition), color var(--transition), transform 0.2s;
+    }
+    .tech-pill:hover { border-color: var(--accent-1); color: var(--text-main); transform: translateY(-2px); }
+    .tech-pill i { font-size: 0.95rem; }
+
+    /* ══════════════════════════════════════════════════
+       9. CERTIFICATES GALLERY (FILTERABLE & MODAL)
+    ══════════════════════════════════════════════════ */
+    #certifications { background: var(--bg-panel); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .cert-filter-nav {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 2.5rem; justify-content: center;
+    }
+    .cert-filter-btn {
+      padding: 8px 18px; border-radius: 100px; font-size: 0.82rem; font-weight: 700;
+      background: var(--bg-card); border: 1px solid var(--border); color: var(--text-sub);
+      transition: all var(--transition);
+    }
+    .cert-filter-btn.active, .cert-filter-btn:hover {
+      background: var(--accent-1); color: #080911; border-color: var(--accent-1);
+    }
+    .certs-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(285px, 1fr)); gap: 1.6rem;
+    }
+    .cert-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md);
+      overflow: hidden; display: flex; flex-direction: column; transition: transform var(--transition), box-shadow var(--transition);
+      cursor: pointer; position: relative;
+    }
+    .cert-card:hover {
+      transform: translateY(-6px); box-shadow: var(--shadow-hover); border-color: var(--border-bright);
+    }
+    .cert-thumb-wrap {
+      position: relative; aspect-ratio: 16/10; background: #0c0d17; overflow: hidden;
+    }
+    .cert-thumb-wrap img {
+      width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;
+    }
+    .cert-card:hover .cert-thumb-wrap img { transform: scale(1.05); }
+    .cert-issuer-badge {
+      position: absolute; top: 10px; left: 10px; background: var(--bg-glass);
+      backdrop-filter: blur(8px); border: 1px solid var(--border); padding: 4px 10px; border-radius: 6px;
+      font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: #fff;
+    }
+    .cert-body { padding: 1.2rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .cert-title { font-size: 0.92rem; font-weight: 700; line-height: 1.4; margin-bottom: 0.4rem; }
+    .cert-date { font-size: 0.74rem; color: var(--text-muted); font-family: var(--font-mono); margin-bottom: 0.8rem; }
+    .cert-click-hint {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 0.78rem; font-weight: 700;
+      color: var(--accent-1); margin-top: auto;
+    }
+
+    /* ══════════════════════════════════════════════════
+       10. CO-CURRICULAR & LEADERSHIP
+    ══════════════════════════════════════════════════ */
+    .activities-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .act-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 1.6rem; display: flex; gap: 1.2rem; align-items: flex-start;
+      transition: transform var(--transition);
+    }
+    .act-card:hover { transform: translateX(5px); border-color: var(--border-bright); }
+    .act-icon {
+      width: 44px; height: 44px; border-radius: 10px; background: var(--tag-bg); color: var(--accent-1);
+      display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0;
+    }
+    .act-title { font-weight: 700; font-size: 1rem; margin-bottom: 0.3rem; }
+    .act-desc { font-size: 0.85rem; color: var(--text-sub); line-height: 1.55; }
+    .act-link {
+      display: inline-flex; align-items: center; gap: 5px; font-size: 0.78rem; font-weight: 700;
+      color: var(--accent-1); margin-top: 0.5rem; cursor: pointer;
+    }
+
+    /* ══════════════════════════════════════════════════
+       11. ACADEMIC REFERENCES & SUPERVISION
+    ══════════════════════════════════════════════════ */
+    #references { border-top: 1px solid var(--border); }
+    .ref-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      padding: 2.5rem; display: grid; grid-template-columns: auto 1fr auto; gap: 2rem; align-items: center;
+      position: relative; overflow: hidden;
+    }
+    .ref-avatar {
+      width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      display: flex; align-items: center; justify-content: center; font-size: 2rem; color: #080911;
+    }
+    .ref-name { font-family: var(--font-head); font-size: 1.4rem; font-weight: 800; margin-bottom: 4px; }
+    .ref-title { color: var(--accent-1); font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; }
+    .ref-inst { color: var(--text-sub); font-size: 0.85rem; margin-bottom: 0.6rem; }
+    .ref-details { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; }
+    .ref-actions { display: flex; flex-direction: column; gap: 8px; }
+
+    /* ══════════════════════════════════════════════════
+       12. CONTACT SECTION
+    ══════════════════════════════════════════════════ */
+    #contact { background: var(--bg-panel); border-top: 1px solid var(--border); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: flex-start; }
+    .contact-card-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; }
+    .contact-item {
+      display: flex; align-items: center; gap: 1.2rem; padding: 1.2rem 1.4rem; background: var(--bg-card);
+      border: 1px solid var(--border); border-radius: var(--radius-md); transition: transform 0.25s, border-color var(--transition);
+    }
+    .contact-item:hover { transform: translateX(5px); border-color: var(--accent-1); }
+    .contact-icon {
+      width: 44px; height: 44px; border-radius: 10px; background: var(--tag-bg); color: var(--accent-1);
+      display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0;
+    }
+    .contact-lbl { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; letter-spacing: 0.08em; }
+    .contact-val { font-size: 0.95rem; font-weight: 600; color: var(--text-main); }
+    .social-wall { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.5rem; }
+    .soc-tile {
+      display: flex; align-items: center; gap: 12px; padding: 1.1rem; background: var(--bg-card);
+      border: 1px solid var(--border); border-radius: var(--radius-md); transition: transform 0.2s, border-color var(--transition);
+    }
+    .soc-tile:hover { transform: translateY(-3px); border-color: var(--accent-1); }
+    .soc-tile i { font-size: 1.3rem; }
+
+    /* ══════════════════════════════════════════════════
+       13. CERTIFICATE MODAL / LIGHTBOX
+    ══════════════════════════════════════════════════ */
+    #cert-modal {
+      position: fixed; inset: 0; z-index: 999999; background: rgba(5, 5, 10, 0.92);
+      backdrop-filter: blur(16px); display: none; align-items: center; justify-content: center;
+      padding: 3vw; opacity: 0; transition: opacity 0.3s ease;
+    }
+    #cert-modal.open { display: flex; opacity: 1; }
+    .modal-content-wrap {
+      max-width: 900px; width: 100%; max-height: 90vh; background: var(--bg-panel);
+      border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden;
+      display: flex; flex-direction: column; box-shadow: 0 25px 80px rgba(0,0,0,0.6); position: relative;
+    }
+    .modal-header {
+      padding: 1rem 1.6rem; border-bottom: 1px solid var(--border); display: flex;
+      justify-content: space-between; align-items: center;
+    }
+    .modal-title { font-family: var(--font-head); font-weight: 700; font-size: 1.1rem; }
+    .modal-close-btn {
+      width: 36px; height: 36px; border-radius: 50%; background: var(--bg-card);
+      border: 1px solid var(--border); color: var(--text-main); display: flex; align-items: center;
+      justify-content: center; font-size: 1rem; cursor: pointer;
+    }
+    .modal-close-btn:hover { background: var(--accent-3); color: #fff; }
+    .modal-img-container {
+      padding: 1.2rem; overflow-y: auto; display: flex; align-items: center; justify-content: center;
+      background: #090910;
+    }
+    .modal-img-container img { max-height: 70vh; width: auto; object-fit: contain; border-radius: 8px; }
+    .modal-footer {
+      padding: 1rem 1.6rem; border-top: 1px solid var(--border); display: flex;
+      justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    }
+
+    /* ══════════════════════════════════════════════════
+       14. ANIMATIONS & SCROLL-TOP
+    ══════════════════════════════════════════════════ */
+    @keyframes float1 {
+      0%,100% { transform: translateY(0) rotate(0deg); }
+      50%     { transform: translateY(-10px) rotate(1.5deg); }
+    }
+    @keyframes float2 {
+      0%,100% { transform: translateY(0) rotate(0deg); }
+      50%     { transform: translateY(8px) rotate(-1.5deg); }
+    }
+    @keyframes pulse {
+      0%,100% { opacity: 1; transform: scale(1); }
+      50%     { opacity: 0.4; transform: scale(0.9); }
+    }
+
+    #scroll-top {
+      position: fixed; bottom: 28px; right: 28px; z-index: 999; width: 46px; height: 46px;
+      border-radius: 50%; background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      color: #080911; display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
+      box-shadow: 0 8px 24px rgba(0, 245, 196, 0.35); opacity: 0; transform: translateY(20px);
+      transition: all 0.3s; pointer-events: none;
+    }
+    #scroll-top.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
+
+    footer {
+      background: var(--bg-panel); border-top: 1px solid var(--border); padding: 3rem 5vw;
+      text-align: center; position: relative; z-index: 1;
+    }
+    .footer-logo {
+      font-family: var(--font-head); font-size: 1.6rem; font-weight: 800;
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 0.4rem;
+    }
+    footer p { color: var(--text-muted); font-size: 0.85rem; }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-card { max-width: 440px; margin: 0 auto; }
+      .about-grid { grid-template-columns: 1fr; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .pub-card { flex-direction: column; }
+      .pub-img-col { width: 100%; height: 220px; }
+      .edu-grid { grid-template-columns: 1fr; }
+      .dossier-grid { grid-template-columns: 1fr; }
+      .skills-category-grid { grid-template-columns: 1fr; }
+      .activities-grid { grid-template-columns: 1fr; }
+      .ref-card { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      section { padding: 70px 0; }
+      .nav-links { display: none; }
+      #hamburger { display: flex; }
+      .hero-name { font-size: 2.6rem; }
+      .float-stat.fs-1 { left: -10px; }
+      .float-stat.fs-2 { right: -10px; }
+      .float-stat.fs-3 { display: none; }
+      .social-wall { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Background Canvas -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- ══════════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════ -->
+  <nav>
+    <a href="#hero" class="nav-logo">
+      <span class="pulse-dot"></span> Miraj Ud Din
+    </a>
+
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#publications">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certificates</a>
+      <a href="#references">References</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:0.8rem;">
+      <button id="theme-toggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-sun" id="theme-icon"></i>
+      </button>
+      <button id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#publications" onclick="closeMobile()">Research &amp; Publications</a>
+    <a href="#projects" onclick="closeMobile()">Projects</a>
+    <a href="#experience" onclick="closeMobile()">Experience</a>
+    <a href="#education" onclick="closeMobile()">Education &amp; Dossier</a>
+    <a href="#skills" onclick="closeMobile()">Skills</a>
+    <a href="#certifications" onclick="closeMobile()">All Certificates</a>
+    <a href="#activities" onclick="closeMobile()">Activities</a>
+    <a href="#references" onclick="closeMobile()">References</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left Column: Biography & Highlights -->
+        <div>
+          <div class="hero-badge-strip">
+            <span class="hero-badge">
+              <i class="fa-solid fa-graduation-cap"></i> Candidate for Master's Scholarship
+            </span>
+            <span class="hero-badge scholarship">
+              <i class="fa-solid fa-microscope"></i> AI &amp; Computer Vision Researcher
+            </span>
+          </div>
+
+          <h1 class="hero-name">
+            Miraj<br><span>Ud Din</span>
+          </h1>
+
+          <p class="hero-title">
+            <b>AI Researcher</b> &bull; Computer Vision &bull; Deep Learning &bull; Machine Learning
+          </p>
+
+          <p class="hero-desc">
+            BS Artificial Intelligence (7th semester, CGPA <strong>3.65/4.00</strong>) at The University of Agriculture, Peshawar.
+            First author on <strong>2 journal manuscripts under review</strong> (PLOS ONE; Journal of Computer Science) and a 3rd benchmarking study in preparation.
+            Supervised by <strong>Dr. Abdullah Khan</strong>. Experienced in medical image segmentation, Explainable AI (XAI), and real-world deployed AI systems.
+          </p>
+
+          <div class="hero-cta">
+            <a href="downloads/Miraj_Ud_Din_Academic_CV.pdf" target="_blank" class="btn btn-primary">
+              <i class="fa-solid fa-file-pdf"></i> Academic CV (PDF)
+            </a>
+            <a href="#publications" class="btn btn-secondary">
+              <i class="fa-solid fa-book-open"></i> View Research
+            </a>
+            <a href="#certifications" class="btn btn-outline">
+              <i class="fa-solid fa-award"></i> View Certificates
+            </a>
+          </div>
+
+          <div class="hero-social">
+            <a href="https://github.com/mirajuddin1357" target="_blank" class="social-pill">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://linkedin.com/in/mirajuddin1357" target="_blank" class="social-pill">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://www.kaggle.com/mirajuddin1357" target="_blank" class="social-pill">
+              <i class="fa-brands fa-kaggle"></i> Kaggle
+            </a>
+            <a href="https://wa.me/923060213131" target="_blank" class="social-pill">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+            <span class="social-pill" title="WeChat ID">
+              <i class="fa-brands fa-weixin"></i> WeChat: miraj-ud-din
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Column: Profile & Floating Stats -->
+        <div class="hero-card">
+          <div class="hero-photo-wrap">
+            <img src="images/profile.png" alt="Miraj Ud Din – AI Researcher" />
+          </div>
+
+          <!-- Floating Stat 1 -->
+          <div class="float-stat fs-1">
+            <div class="stat-icon" style="background:rgba(0,245,196,0.12); color:var(--accent-1);">
+              <i class="fa-solid fa-file-circle-check"></i>
+            </div>
+            <div>
+              <div class="stat-num">3 Papers</div>
+              <div class="stat-lbl">PLOS ONE &bull; JCS</div>
+            </div>
+          </div>
+
+          <!-- Floating Stat 2 -->
+          <div class="float-stat fs-2">
+            <div class="stat-icon" style="background:rgba(123,94,167,0.15); color:var(--accent-2);">
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <div>
+              <div class="stat-num">3.65</div>
+              <div class="stat-lbl">CGPA / 4.00</div>
+            </div>
+          </div>
+
+          <!-- Floating Stat 3 -->
+          <div class="float-stat fs-3">
+            <div class="stat-icon" style="background:rgba(255,107,107,0.12); color:var(--accent-3);">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <div>
+              <div class="stat-num">96.0%</div>
+              <div class="stat-lbl">YOLO Mask mAP@0.5</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       ABOUT ME & SCHOLARSHIP PROFILE
+  ══════════════════════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div>
+          <span class="section-label"><i class="fa-solid fa-user-astronaut"></i> Research Profile</span>
+          <h2 class="section-title">Bridging Theory &amp;<br>High-Impact Research</h2>
+          <div class="divider"></div>
+
+          <p style="color:var(--text-sub); margin-bottom:1rem; line-height:1.8;">
+            I am a 7th-semester Artificial Intelligence undergraduate at the <strong>Institute of Computer Sciences &amp; Information Technology (ICS/IT), The University of Agriculture, Peshawar</strong> (graduating June 2027). My research focuses on <strong>Computer Vision, Explainable AI (XAI), Medical Image Segmentation, and Machine Learning Optimization</strong>.
+          </p>
+
+          <p style="color:var(--text-sub); margin-bottom:1.5rem; line-height:1.8;">
+            Under the supervision of <strong>Dr. Abdullah Khan</strong>, I lead research projects resulting in two high-quality journal submissions (PLOS ONE and Journal of Computer Science) and a third benchmarking study underway. I am driven by the goal of pursuing a <strong>Master's Degree via international scholarship</strong>, applying deep technical knowledge to healthcare AI, assistive technology, and scientific innovation.
+          </p>
+
+          <div class="about-tag-grid">
+            <span class="about-tag">Computer Vision</span>
+            <span class="about-tag">Medical Image Segmentation</span>
+            <span class="about-tag">Explainable AI (Grad-CAM)</span>
+            <span class="about-tag">YOLO Architectures (v8–v26)</span>
+            <span class="about-tag">Hyperparameter Optimization (Optuna)</span>
+            <span class="about-tag">Retrieval-Augmented Gen (RAG)</span>
+          </div>
+
+          <div class="info-chips-grid">
+            <div class="info-chip"><i class="fa-solid fa-location-dot"></i> Peshawar, KPK, Pakistan</div>
+            <div class="info-chip"><i class="fa-solid fa-certificate"></i> English Proficiency Certified</div>
+            <div class="info-chip"><i class="fa-solid fa-passport"></i> Passport Ready: GA7791721</div>
+            <div class="info-chip"><i class="fa-solid fa-language"></i> English (Fluent) &bull; Urdu &bull; Pashto</div>
+          </div>
+        </div>
+
+        <div class="about-highlight-box">
+          <div class="scholarship-badge-header">
+            <i class="fa-solid fa-award"></i> Master's Scholarship Dossier
+          </div>
+          <p style="color:var(--text-sub); font-size:0.92rem; line-height:1.7; margin-bottom:1.2rem;">
+            Fully prepared for competitive graduate admissions and scholarship committees worldwide (Erasmus Mundus, CSC, MEXT, Chevening, Korean GKS, European &amp; North American graduate programs).
+          </p>
+
+          <div style="display:flex; flex-direction:column; gap:0.9rem;">
+            <div style="display:flex; align-items:center; gap:12px; font-size:0.88rem;">
+              <i class="fa-solid fa-circle-check" style="color:var(--accent-1);"></i>
+              <span><strong>Supervisor Recommendation:</strong> Official letter (Ref 040) from Dr. Abdullah Khan.</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:12px; font-size:0.88rem;">
+              <i class="fa-solid fa-circle-check" style="color:var(--accent-1);"></i>
+              <span><strong>BS AI Hope Certificate:</strong> Verified status with expected graduation June 2027.</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:12px; font-size:0.88rem;">
+              <i class="fa-solid fa-circle-check" style="color:var(--accent-1);"></i>
+              <span><strong>Language Proficiency:</strong> Medium of instruction certified in English.</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:12px; font-size:0.88rem;">
+              <i class="fa-solid fa-circle-check" style="color:var(--accent-1);"></i>
+              <span><strong>Academic Excellence:</strong> 97.3% in SSC, 78.5% in HSSC, 3.65 CGPA in BS AI.</span>
+            </div>
+          </div>
+
+          <div style="margin-top:1.8rem; padding-top:1.2rem; border-top:1px solid var(--border); display:flex; gap:1rem;">
+            <button onclick="openCertModal('images/certificates/Miraj_Ud_Din_Supervisor_Recommendation_Letter.png', 'Official Supervisor Recommendation Letter — Dr. Abdullah Khan (Ref 040)')" class="btn btn-primary" style="padding:8px 18px; font-size:0.8rem;">
+              <i class="fa-solid fa-envelope-open-text"></i> View Letter
+            </button>
+            <button onclick="openCertModal('images/certificates/Miraj Ud Din English Proficiency Certificate.png', 'English Language Proficiency Certificate — UAP')" class="btn btn-outline" style="padding:8px 18px; font-size:0.8rem;">
+              <i class="fa-solid fa-file-lines"></i> English Cert
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       PUBLICATIONS & RESEARCH
+  ══════════════════════════════════════════════════ -->
+  <section id="publications">
+    <div class="container">
+      <span class="section-label"><i class="fa-solid fa-flask-vial"></i> Scholarly Output</span>
+      <h2 class="section-title">Research Publications</h2>
+      <div class="divider"></div>
+      <p class="section-sub">
+        Peer-reviewed journal submissions and benchmarking investigations with reproducible code, explainability, and live deployed systems.
+      </p>
+
+      <!-- Publication 1: Brain Tumor (PLOS ONE) -->
+      <div class="pub-card">
+        <div class="pub-img-col" onclick="openCertModal('images/brain_tumor_segmentation.png', 'PLOS ONE Research Figure: Brain Tumor MRI Segmentation (YOLOv11x-seg & Grad-CAM XAI)')" style="cursor:pointer;" title="Click to inspect full resolution">
+          <img src="images/brain_tumor_segmentation.png" alt="Brain Tumor Segmentation in MRI" />
+        </div>
+        <div class="pub-body">
+          <div class="pub-status-badge status-review">
+            <i class="fa-solid fa-clock-rotate-left"></i> PLOS ONE &bull; Under Review (Submitted Oct 2026)
+          </div>
+          <h3 class="pub-title">
+            Automated Brain Tumor Segmentation and Classification in MRI Using YOLO-Based Deep Learning with Explainability and Deployment
+          </h3>
+          <p class="pub-authors">
+            <b>Miraj Ud Din¹</b>, Abdullah Khan, Dzati Athiar Ramli, Musa Khan, Muhammad Idrees, Wahid Ullah
+          </p>
+          <div class="pub-meta">
+            <span><i class="fa-solid fa-user-tag"></i> 1st Author &bull; Primary Investigator</span>
+            <span><i class="fa-solid fa-database"></i> Figshare v8 (3,064 T1-CE MRI slices)</span>
+            <span><i class="fa-solid fa-shield-virus"></i> Glioma, Meningioma, Pituitary</span>
+          </div>
+          <p class="pub-desc">
+            Evaluated YOLOv26x-seg (2026) and YOLOv11x-seg (2024) architectures for automated segmentation and 3-class tumor categorization. Implemented Grad-CAM heatmaps for visual interpretability and deployed an interactive inference application with ONNX Runtime and Streamlit. Achieved 96.0% mask mAP@0.5 (94.69% precision, 92.84% recall).
+          </p>
+          <div class="pub-links">
+            <a href="https://brain-tumor-seg-cls-yolo-with-xai.streamlit.app/" target="_blank" class="btn btn-primary" style="padding:8px 16px; font-size:0.8rem;">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Streamlit App
+            </a>
+            <a href="https://github.com/mirajuddin1357/Brain-Tumor-Seg-Cls-YOLO-XAI" target="_blank" class="btn btn-outline" style="padding:8px 16px; font-size:0.8rem;">
+              <i class="fa-brands fa-github"></i> GitHub Repo
+            </a>
+            <span class="btn btn-outline" style="padding:8px 16px; font-size:0.8rem; border-color:var(--accent-1); color:var(--accent-1); cursor:default;">
+              <i class="fa-solid fa-square-poll-vertical"></i> 96.0% mAP@0.5
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Publication 2: Smartphone Price Prediction (JCS) -->
+      <div class="pub-card">
+        <div class="pub-img-col" onclick="openCertModal('images/mobile_price_prediction.png', 'Journal of Computer Science (JCS) Research Figure: 18 Regressors Benchmark & Optuna TPE Tuning')" style="cursor:pointer;" title="Click to inspect full resolution">
+          <img src="images/mobile_price_prediction.png" alt="Smartphone Price Prediction ML" />
+        </div>
+        <div class="pub-body">
+          <div class="pub-status-badge status-review">
+            <i class="fa-solid fa-clock-rotate-left"></i> Journal of Computer Science (JCS) &bull; Under Review (Submitted June 2026)
+          </div>
+          <h3 class="pub-title">
+            A Comparative Analysis of Machine Learning Regression Models for Smartphone Price Prediction with Optuna Hyperparameter Optimization and Streamlit Deployment
+          </h3>
+          <p class="pub-authors">
+            <b>Miraj Ud Din¹</b>, Musa Khan, Abdullah Khan, Dzati Athiar Ramli, Ahmad Aziz
+          </p>
+          <div class="pub-meta">
+            <span><i class="fa-solid fa-user-tag"></i> 1st Author</span>
+            <span><i class="fa-solid fa-chart-line"></i> 18 Regression Algorithms Compared</span>
+            <span><i class="fa-solid fa-sliders"></i> Optuna TPE (50 Trials)</span>
+          </div>
+          <p class="pub-desc">
+            Extensive empirical benchmark of 18 regression algorithms on an uncleaned Kaggle smartphone dataset across 24 technical hardware features. XGBoost achieved top performance with an R² score of 0.9013 and MAE of 0.2102. Fully deployed as an interactive multi-currency Streamlit web application.
+          </p>
+          <div class="pub-links">
+            <a href="https://mobile-price-prediction-1.streamlit.app/" target="_blank" class="btn btn-primary" style="padding:8px 16px; font-size:0.8rem;">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Streamlit App
+            </a>
+            <a href="https://github.com/mirajuddin1357/Mobile-Price-Prediction" target="_blank" class="btn btn-outline" style="padding:8px 16px; font-size:0.8rem;">
+              <i class="fa-brands fa-github"></i> GitHub Repo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Publication 3: Mobility Aid Detection (In Prep) -->
+      <div class="pub-card">
+        <div class="pub-img-col" onclick="openCertModal('images/mobility_aid_detection.png', 'Benchmarking Study Figure: YOLOv8, YOLOv9 & YOLOv10 for Mobility Aid Detection')" style="cursor:pointer;" title="Click to inspect full resolution">
+          <img src="images/mobility_aid_detection.png" alt="Mobility Aid Detection YOLO" />
+        </div>
+        <div class="pub-body">
+          <div class="pub-status-badge status-prep">
+            <i class="fa-solid fa-pen-fancy"></i> Manuscript in Preparation &bull; Benchmarking Study
+          </div>
+          <h3 class="pub-title">
+            Benchmarking YOLOv8, YOLOv9, and YOLOv10 for Detection of People Using Mobility Aids with Explainability and Deployment
+          </h3>
+          <p class="pub-authors">
+            <b>Miraj Ud Din¹</b>, Abdullah Khan, et al.
+          </p>
+          <div class="pub-meta">
+            <span><i class="fa-solid fa-wheelchair"></i> Freiburg Mobility Aids (15,200 RGB Images)</span>
+            <span><i class="fa-solid fa-layer-group"></i> 5 Classes: Wheelchair, Crutches, Walking Frame, etc.</span>
+          </div>
+          <p class="pub-desc">
+            Rigorous comparison of YOLOv10m (2024), YOLOv9c (2024), and YOLOv8m (2023) under uniform training parameters (100 epochs, 640×640). YOLOv10 demonstrated superior balance, achieving 95.6% mAP@0.5, 92.4% precision, and 90.3% recall across 8,447 labelled test instances.
+          </p>
+          <div class="pub-links">
+            <span class="btn btn-outline" style="padding:8px 16px; font-size:0.8rem;">
+              <i class="fa-solid fa-chart-simple"></i> 95.6% mAP@0.5 Winner
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       PROJECTS SECTION
+  ══════════════════════════════════════════════════ -->
+  <section id="projects">
+    <div class="container">
+      <span class="section-label"><i class="fa-solid fa-laptop-code"></i> Engineering &amp; ML Systems</span>
+      <h2 class="section-title">Deployed AI Projects</h2>
+      <div class="divider"></div>
+      <p class="section-sub">
+        End-to-end AI applications addressing complex challenges — from extreme class imbalance to medical segmentation with explainability.
+      </p>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Brain Tumor MRI -->
+        <div class="project-card">
+          <div class="proj-img-wrap" onclick="openCertModal('images/brain_tumor_segmentation.png', 'Clinical AI Deployment: YOLOv11x-seg Brain Tumor MRI Segmentation & Grad-CAM XAI')" style="cursor:pointer;" title="Click to inspect full resolution">
+            <img src="images/brain_tumor_segmentation.png" alt="Brain Tumor Segmentation App" />
+            <span class="proj-badge">Live ✓</span>
+            <div class="proj-links-float">
+              <a href="https://brain-tumor-seg-cls-yolo-with-xai.streamlit.app/" target="_blank" class="proj-link-btn" title="Live Streamlit App"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="https://github.com/mirajuddin1357/Brain-Tumor-Seg-Cls-YOLO-XAI" target="_blank" class="proj-link-btn" title="GitHub Repo"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">
+              Brain Tumor Segmentation &amp; Classification in MRI
+              <small>YOLOv11x-seg &bull; Grad-CAM Explainable AI &bull; ONNX</small>
+            </h3>
+            <p class="proj-desc">
+              Trained on 3,064 T1-weighted contrast-enhanced MRI slices across 233 patients. Segmented glioma, meningioma, and pituitary tumors with high precision. Integrates Grad-CAM visual heatmaps and deployed via ONNX Runtime for low-latency clinical inference.
+            </p>
+            <div class="proj-metric">
+              <span class="metric-chip"><i class="fa-solid fa-check"></i> Mask mAP: 96.0%</span>
+              <span class="metric-chip"><i class="fa-solid fa-eye"></i> Grad-CAM XAI</span>
+              <span class="metric-chip"><i class="fa-solid fa-bolt"></i> ONNX Runtime</span>
+            </div>
+            <div class="proj-tags">
+              <span class="proj-tag">PyTorch</span>
+              <span class="proj-tag">YOLOv11</span>
+              <span class="proj-tag">Grad-CAM</span>
+              <span class="proj-tag">Streamlit</span>
+              <span class="proj-tag">Medical Imaging</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <a href="https://brain-tumor-seg-cls-yolo-with-xai.streamlit.app/" target="_blank"><i class="fa-solid fa-globe"></i> Live Web App</a>
+            <a href="https://github.com/mirajuddin1357/Brain-Tumor-Seg-Cls-YOLO-XAI" target="_blank"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+          </div>
+        </div>
+
+        <!-- Project 2: Mobility Aid Detection -->
+        <div class="project-card">
+          <div class="proj-img-wrap" onclick="openCertModal('images/mobility_aid_detection.png', 'Computer Vision: YOLOv10 vs YOLOv9 vs YOLOv8 Mobility Aid Detection Benchmark')" style="cursor:pointer;" title="Click to inspect full resolution">
+            <img src="images/mobility_aid_detection.png" alt="Mobility Aid User Detection App" />
+            <span class="proj-badge prep">Benchmarking ✓</span>
+            <div class="proj-links-float">
+              <a href="https://github.com/mirajuddin1357" target="_blank" class="proj-link-btn" title="GitHub Repo"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">
+              Mobility-Aid User Detection System
+              <small>YOLOv10 vs YOLOv9 vs YOLOv8 &bull; Computer Vision</small>
+            </h3>
+            <p class="proj-desc">
+              Trained on the Freiburg Mobility Aids dataset (15,200 images, 8,447 labelled test objects) across 5 classes: person, crutches, wheelchair, push wheelchair, and walking frame. Designed for smart accessible urban infrastructure and autonomous navigation.
+            </p>
+            <div class="proj-metric">
+              <span class="metric-chip"><i class="fa-solid fa-trophy"></i> Best: YOLOv10m</span>
+              <span class="metric-chip"><i class="fa-solid fa-bullseye"></i> 95.6% mAP@0.5</span>
+              <span class="metric-chip"><i class="fa-solid fa-images"></i> 15,200 Dataset</span>
+            </div>
+            <div class="proj-tags">
+              <span class="proj-tag">Computer Vision</span>
+              <span class="proj-tag">Object Detection</span>
+              <span class="proj-tag">YOLOv10</span>
+              <span class="proj-tag">Assistive Tech</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <a href="https://github.com/mirajuddin1357" target="_blank"><i class="fa-brands fa-github"></i> Research Code</a>
+          </div>
+        </div>
+
+        <!-- Project 3: Smartphone Price Prediction -->
+        <div class="project-card">
+          <div class="proj-img-wrap" onclick="openCertModal('images/mobile_price_prediction.png', 'Machine Learning System: Smartphone Price Prediction (18 Regressors & Optuna TPE)')" style="cursor:pointer;" title="Click to inspect full resolution">
+            <img src="images/mobile_price_prediction.png" alt="Smartphone Price Prediction ML App" />
+            <span class="proj-badge">Live ✓</span>
+            <div class="proj-links-float">
+              <a href="https://mobile-price-prediction-1.streamlit.app/" target="_blank" class="proj-link-btn" title="Live App"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="https://github.com/mirajuddin1357/Mobile-Price-Prediction" target="_blank" class="proj-link-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">
+              Smartphone Price Prediction with Optuna
+              <small>Comparative ML Regression &bull; Multi-Currency Deployment</small>
+            </h3>
+            <p class="proj-desc">
+              Evaluated 18 ML algorithms on an uncleaned Kaggle smartphone dataset. Automated hyperparameter tuning via Optuna TPE over 50 trials. Deployed as a real-time web application with multi-currency estimation (PKR / USD / EUR / INR / CNY).
+            </p>
+            <div class="proj-metric">
+              <span class="metric-chip"><i class="fa-solid fa-chart-line"></i> R² = 0.9013</span>
+              <span class="metric-chip"><i class="fa-solid fa-bullseye"></i> MAE = 0.2102</span>
+              <span class="metric-chip"><i class="fa-solid fa-sliders"></i> 50 Optuna Trials</span>
+            </div>
+            <div class="proj-tags">
+              <span class="proj-tag">XGBoost</span>
+              <span class="proj-tag">Optuna TPE</span>
+              <span class="proj-tag">Streamlit</span>
+              <span class="proj-tag">Scikit-learn</span>
+              <span class="proj-tag">18 Models</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <a href="https://mobile-price-prediction-1.streamlit.app/" target="_blank"><i class="fa-solid fa-globe"></i> Live Web App</a>
+            <a href="https://github.com/mirajuddin1357/Mobile-Price-Prediction" target="_blank"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+          </div>
+        </div>
+
+        <!-- Project 4: Credit Card Fraud Detection -->
+        <div class="project-card">
+          <div class="proj-img-wrap" onclick="openCertModal('images/credit_card_fraud.png', 'Cybersecurity AI: Credit Card Fraud Detection (SMOTE & Precision-Recall Optimization)')" style="cursor:pointer;" title="Click to inspect full resolution">
+            <img src="images/credit_card_fraud.png" alt="Credit Card Fraud Detection App" />
+            <span class="proj-badge" style="background:var(--accent-3);">Live ✓</span>
+            <div class="proj-links-float">
+              <a href="https://credit-card-fraud-detection-classification.streamlit.app/" target="_blank" class="proj-link-btn" title="Live App"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="https://github.com/mirajuddin1357/Credit-Card-Fraud-Detection" target="_blank" class="proj-link-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">
+              Credit Card Fraud Detection Classification
+              <small>Extreme Imbalance Handling &bull; SMOTE &bull; XGBoost</small>
+            </h3>
+            <p class="proj-desc">
+              Engineered a classification pipeline on the ULB Kaggle dataset (284,807 transactions, only 492 frauds, 0.17% ratio). Handled severe skew with SMOTE and robust scaling. Optuna-tuned XGBoost yielded 99.97% F1 and 100% fraud recall on the balanced holdout set.
+            </p>
+            <div class="proj-metric">
+              <span class="metric-chip"><i class="fa-solid fa-shield-halved"></i> 99.97% F1 Score</span>
+              <span class="metric-chip"><i class="fa-solid fa-scale-balanced"></i> SMOTE Applied</span>
+              <span class="metric-chip"><i class="fa-solid fa-bolt"></i> 100% Recall</span>
+            </div>
+            <div class="proj-tags">
+              <span class="proj-tag">XGBoost</span>
+              <span class="proj-tag">SMOTE</span>
+              <span class="proj-tag">Random Forest</span>
+              <span class="proj-tag">Streamlit</span>
+              <span class="proj-tag">Optuna</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <a href="https://credit-card-fraud-detection-classification.streamlit.app/" target="_blank"><i class="fa-solid fa-globe"></i> Live Web App</a>
+            <a href="https://github.com/mirajuddin1357/Credit-Card-Fraud-Detection" target="_blank"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       EXPERIENCE SECTION
+  ══════════════════════════════════════════════════ -->
+  <section id="experience">
+    <div class="container">
+      <span class="section-label"><i class="fa-solid fa-briefcase"></i> Track Record</span>
+      <h2 class="section-title">Research &amp; Work Experience</h2>
+      <div class="divider"></div>
+
+      <div class="timeline">
+
+        <!-- Timeline 1: Academic Research Supervision -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Academic Research &amp; Laboratory Supervision</h3>
+                <p class="exp-company">The University of Agriculture, Peshawar &bull; Institute of Computer Sciences &amp; IT (ICS/IT)</p>
+              </div>
+              <span class="exp-date">Oct 2025 – Present</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Supervised by <strong>Dr. Abdullah Khan</strong> (Associate Professor, ICS/IT) across computer vision, data science, and deep learning.</li>
+              <li>Led experimental design, ablation studies, model benchmarking, and paper drafting across three major manuscripts (PLOS ONE, JCS, and ongoing YOLO benchmarking).</li>
+              <li>Mentored peers in deep learning workflows, LaTeX paper composition, and hyperparameter optimization techniques.</li>
+              <li>Contributed to departmental research seminar organization and academic outreach.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Timeline 2: M3Hive Internship -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">AI Engineer Intern</h3>
+                <p class="exp-company">M3Hive &bull; Islamabad, Pakistan</p>
+              </div>
+              <span class="exp-date">June 2026 – Sept 2026</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Engineered <strong>Generative AI and Retrieval-Augmented Generation (RAG)</strong> pipelines using LangChain and vector embeddings.</li>
+              <li>Developed intelligent conversational agents and multi-channel automation workflows for Messenger, WhatsApp, and email platforms.</li>
+              <li>Implemented prompt engineering strategies and evaluation metrics for enterprise customer communication workflows.</li>
+            </ul>
+            <div style="margin-top:1rem;">
+              <button onclick="openCertModal('images/certificates/M3Hive_internship_certificate_as_Al Engineer Intern.png', 'M3Hive Internship Certificate — AI Engineer Intern')" class="btn btn-outline" style="padding:6px 14px; font-size:0.78rem;">
+                <i class="fa-solid fa-certificate"></i> View Internship Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       EDUCATION & SCHOLARSHIP DOSSIER
+  ══════════════════════════════════════════════════ -->
+  <section id="education">
+    <div class="container">
+      <span class="section-label"><i class="fa-solid fa-building-columns"></i> Academic Foundation</span>
+      <h2 class="section-title">Education &amp; Credentials</h2>
+      <div class="divider"></div>
+      <p class="section-sub">
+        Consistently outstanding academic trajectory backed by official certificates and supervisor endorsements.
+      </p>
+
+      <div class="edu-grid">
+
+        <!-- University Degree -->
+        <div class="edu-card">
+          <div class="edu-banner">
+            <img src="images/uap_campus_banner.png" alt="University of Agriculture Peshawar" />
+            <div class="edu-banner-overlay">
+              <span class="edu-banner-title">The University of Agriculture, Peshawar</span>
+            </div>
+          </div>
+          <div class="edu-content">
+            <div>
+              <h3 class="edu-deg">BS Artificial Intelligence</h3>
+              <p class="edu-inst">Institute of Computer Sciences &amp; IT (ICS/IT)</p>
+              <p class="edu-dept">Session: 2023 – June 2027 (Expected) &bull; Currently 7th Semester</p>
+              <div style="display:flex; flex-wrap:wrap; gap:6px;">
+                <span class="about-tag">Computer Vision</span>
+                <span class="about-tag">Swarm Intelligence</span>
+                <span class="about-tag">Deep Learning</span>
+              </div>
+            </div>
+            <div class="cgpa-box">
+              <div class="cgpa-val">3.65</div>
+              <div class="cgpa-lbl">CGPA / 4.00</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary & Higher Secondary -->
+        <div class="edu-card" style="justify-content:space-between; padding:2rem;">
+          <div>
+            <h3 class="edu-deg" style="font-size:1.15rem; margin-bottom:0.8rem;">Secondary &amp; Higher Secondary Education</h3>
+
+            <div style="margin-bottom:1.4rem; padding-bottom:1rem; border-bottom:1px solid var(--border);">
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <strong style="color:var(--text-main);">HSSC Pre-Engineering</strong>
+                <span style="font-family:var(--font-mono); font-weight:700; color:var(--accent-1);">864 / 1100</span>
+              </div>
+              <p style="font-size:0.84rem; color:var(--text-sub);">BISE Malakand &bull; 2021 – 2023</p>
+              <p style="font-size:0.78rem; color:var(--text-muted);">Mathematics, Physics, Chemistry</p>
+            </div>
+
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <strong style="color:var(--text-main);">SSC Science (Matriculation)</strong>
+                <span style="font-family:var(--font-mono); font-weight:700; color:var(--accent-1);">1070 / 1100 (97.3%)</span>
+              </div>
+              <p style="font-size:0.84rem; color:var(--text-sub);">BISE Malakand &bull; 2019 – 2021</p>
+              <p style="font-size:0.78rem; color:var(--accent-4); font-weight:600;">Top Grade &bull; Academic Distinction</p>
+            </div>
+          </div>
+
+          <div style="margin-top:1.5rem; background:rgba(0,245,196,0.06); border-radius:var(--radius-sm); padding:0.8rem 1.2rem; font-size:0.8rem; color:var(--text-sub);">
+            <i class="fa-solid fa-circle-info" style="color:var(--accent-1); margin-right:6px;"></i> All verified transcripts, degrees, and certificates available upon request.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Essential Scholarship Dossier Documents -->
+      <h3 style="font-family:var(--font-head); font-size:1.3rem; margin-bottom:1.2rem;">Official Scholarship Documents</h3>
+      <div class="dossier-grid">
+
+        <div class="dossier-card">
+          <div>
+            <div class="dossier-icon"><i class="fa-solid fa-file-signature"></i></div>
+            <h4 class="dossier-name">Supervisor Recommendation Letter</h4>
+            <p class="dossier-sub">Official recommendation (Ref. No. 040, dated 02 Nov 2026) issued by Dr. Abdullah Khan, Associate Professor ICS/IT.</p>
+          </div>
+          <span class="dossier-link" onclick="openCertModal('images/certificates/Miraj_Ud_Din_Supervisor_Recommendation_Letter.png', 'Supervisor Recommendation Letter (Ref 040) — Dr. Abdullah Khan')">
+            View Official Letter <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </div>
+
+        <div class="dossier-card">
+          <div>
+            <div class="dossier-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h4 class="dossier-name">BS AI Hope Certificate</h4>
+            <p class="dossier-sub">Formal institution certificate testifying to expected completion in June 2027 for Master's scholarship applications.</p>
+          </div>
+          <span class="dossier-link" onclick="openCertModal('images/certificates/Miraj Ud Din BS AI Hope Certificate .png', 'Official BS AI Hope Certificate — UAP')">
+            View Hope Certificate <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </div>
+
+        <div class="dossier-card">
+          <div>
+            <div class="dossier-icon"><i class="fa-solid fa-language"></i></div>
+            <h4 class="dossier-name">English Proficiency Certificate</h4>
+            <p class="dossier-sub">Certifies all undergraduate courses, examinations, and laboratory work conducted in English.</p>
+          </div>
+          <span class="dossier-link" onclick="openCertModal('images/certificates/Miraj Ud Din English Proficiency Certificate.png', 'Official English Language Proficiency Certificate — UAP')">
+            View Language Certificate <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       TECHNICAL SKILLS
+  ══════════════════════════════════════════════════ -->
+  <section id="skills">
+    <div class="container">
+      <span class="section-label"><i class="fa-solid fa-layer-group"></i> Technical Proficiencies</span>
+      <h2 class="section-title">Skills &amp; Toolkit</h2>
+      <div class="divider"></div>
+      <p class="section-sub">
+        Comprehensive expertise across deep learning frameworks, computer vision architectures, ML optimization, and deployment pipelines.
+      </p>
+
+      <div class="skills-category-grid">
+
+        <!-- Category 1: Deep Learning & Computer Vision -->
+        <div class="skill-card">
+          <div class="skill-card-title"><i class="fa-solid fa-brain"></i> Deep Learning &amp; Computer Vision</div>
+          
+          <div class="skill-bar-item">
+            <div class="skill-bar-hdr">PyTorch &bull; TensorFlow &bull; Keras <span>92%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-hdr">YOLO (v8, v9, v10, v11, v26) Segmentation &bull; Detection <span>95%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-hdr">Explainable AI (Grad-CAM &bull; Feature Attribution) <span>88%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-hdr">OpenCV &bull; Medical Image Preprocessing <span>90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+        </div>
+
+        <!-- Category 2: Machine Learning & Optimization -->
+        <div class="skill-card">
+          <div class="skill-card-title"><i class="fa-solid fa-sliders"></i> Machine Learning &amp; Data Science</div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-hdr">Scikit-learn &bull; Regression &bull; Classification <span>95%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-hdr">XGBoost &bull; LightGBM &bull; CatBoost <span>94%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="94"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-hdr">Optuna TPE (Hyperparameter Optimization) <span>90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-hdr">Imbalanced Data (SMOTE &bull; Class Weighting) <span>92%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tools, Languages & Frameworks Chips Wall -->
+      <div class="skill-card">
+        <div class="skill-card-title"><i class="fa-solid fa-toolbox"></i> Complete Tech Stack &amp; Research Tools</div>
+        <div class="chips-wall">
+          <span class="tech-pill"><i class="devicon-python-plain colored"></i> Python</span>
+          <span class="tech-pill"><i class="fa-solid fa-database" style="color:#00f5c4;"></i> SQL</span>
+          <span class="tech-pill"><i class="devicon-numpy-original colored"></i> NumPy</span>
+          <span class="tech-pill"><i class="devicon-pandas-original colored"></i> Pandas</span>
+          <span class="tech-pill"><i class="fa-solid fa-chart-line" style="color:#ff6b6b;"></i> Matplotlib &bull; Seaborn</span>
+          <span class="tech-pill"><i class="fa-solid fa-chart-pie" style="color:#ffd166;"></i> Plotly</span>
+          <span class="tech-pill"><i class="devicon-pytorch-original colored"></i> PyTorch</span>
+          <span class="tech-pill"><i class="devicon-tensorflow-original colored"></i> TensorFlow</span>
+          <span class="tech-pill"><i class="fa-solid fa-network-wired" style="color:#ff6b9d;"></i> Keras</span>
+          <span class="tech-pill"><i class="fa-solid fa-eye" style="color:#00f5c4;"></i> OpenCV</span>
+          <span class="tech-pill"><i class="fa-solid fa-crosshairs" style="color:#ffd166;"></i> Ultralytics YOLO</span>
+          <span class="tech-pill"><i class="fa-solid fa-brain" style="color:#7b5ea7;"></i> Grad-CAM XAI</span>
+          <span class="tech-pill"><i class="fa-solid fa-robot" style="color:#00f5c4;"></i> LangChain &bull; RAG</span>
+          <span class="tech-pill"><i class="fa-solid fa-stream" style="color:#ff4b4b;"></i> Streamlit</span>
+          <span class="tech-pill"><i class="fa-solid fa-microchip" style="color:#3a86ff;"></i> ONNX Runtime</span>
+          <span class="tech-pill"><i class="devicon-fastapi-plain colored"></i> FastAPI</span>
+          <span class="tech-pill"><i class="devicon-docker-plain colored"></i> Docker</span>
+          <span class="tech-pill"><i class="devicon-git-plain colored"></i> Git &amp; GitHub</span>
+          <span class="tech-pill"><i class="devicon-jupyter-plain colored"></i> Jupyter &bull; Colab</span>
+          <span class="tech-pill"><i class="fa-solid fa-square-root-variable" style="color:#00f5c4;"></i> LaTeX &bull; Overleaf</span>
+          <span class="tech-pill"><i class="fa-solid fa-book-bookmark" style="color:#ffd166;"></i> EndNote</span>
+          <span class="tech-pill"><i class="devicon-vscode-plain colored"></i> VS Code</span>
+          <span class="tech-pill"><i class="fa-brands fa-microsoft" style="color:#00a4ef;"></i> Azure AI (AI-900)</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       CERTIFICATIONS SECTION (ALL 22 CERTIFICATES DIRECTLY DISPLAYED)
+  ══════════════════════════════════════════════════ -->
+  <section id="certifications">
+    <div class="container">
+      <span class="section-label"><i class="fa-solid fa-stamp"></i> Verified Credentials</span>
+      <h2 class="section-title">Certificates &amp; Diplomas</h2>
+      <div class="divider"></div>
+      <p class="section-sub">
+        All 22 verified certificates and official academic documents. Click on any certificate to inspect full resolution.
+      </p>
+
+      <!-- Category Filter Tabs -->
+      <div class="cert-filter-nav">
+        <button class="cert-filter-btn active" onclick="filterCerts('all')">All Credentials (22)</button>
+        <button class="cert-filter-btn" onclick="filterCerts('scholarship')">Scholarship &amp; Academic (4)</button>
+        <button class="cert-filter-btn" onclick="filterCerts('ai-ml')">AI &amp; Deep Learning (5)</button>
+        <button class="cert-filter-btn" onclick="filterCerts('datascience')">Data Science &amp; Cloud (6)</button>
+        <button class="cert-filter-btn" onclick="filterCerts('research-writing')">Research &amp; Writing (3)</button>
+        <button class="cert-filter-btn" onclick="filterCerts('activities')">Leadership &amp; Workshops (4)</button>
+      </div>
+
+      <div class="certs-grid" id="certs-container">
+
+        <!-- 1. Recommendation Letter -->
+        <div class="cert-card" data-cat="scholarship" onclick="openCertModal('images/certificates/Miraj_Ud_Din_Supervisor_Recommendation_Letter.png', 'Supervisor Recommendation Letter (Ref 040) — Dr. Abdullah Khan')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Miraj_Ud_Din_Supervisor_Recommendation_Letter.png" alt="Supervisor Recommendation Letter" loading="lazy" />
+            <span class="cert-issuer-badge">AUP &bull; Ref 040</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Academic Supervisor Recommendation Letter</h4>
+              <p class="cert-date">Issued: 02 Nov 2026 &bull; Dr. Abdullah Khan</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Full Letter</span>
+          </div>
+        </div>
+
+        <!-- 2. BS AI Hope Certificate -->
+        <div class="cert-card" data-cat="scholarship" onclick="openCertModal('images/certificates/Miraj Ud Din BS AI Hope Certificate .png', 'Official BS AI Hope Certificate — UAP')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Miraj Ud Din BS AI Hope Certificate .png" alt="BS AI Hope Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">University of Agriculture</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Official BS AI Hope Certificate</h4>
+              <p class="cert-date">Session: 2023–2027 &bull; CGPA 3.65/4.00</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Document</span>
+          </div>
+        </div>
+
+        <!-- 3. English Proficiency Certificate -->
+        <div class="cert-card" data-cat="scholarship" onclick="openCertModal('images/certificates/Miraj Ud Din English Proficiency Certificate.png', 'English Language Proficiency Certificate — UAP')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Miraj Ud Din English Proficiency Certificate.png" alt="English Proficiency Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">Official Document</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">English Language Proficiency Certificate</h4>
+              <p class="cert-date">Official Medium of Instruction Certificate</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Document</span>
+          </div>
+        </div>
+
+        <!-- 4. M3Hive AI Engineer Internship -->
+        <div class="cert-card" data-cat="scholarship ai-ml" onclick="openCertModal('images/certificates/M3Hive_internship_certificate_as_Al Engineer Intern.png', 'M3Hive Internship Certificate — AI Engineer Intern')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/M3Hive_internship_certificate_as_Al Engineer Intern.png" alt="M3Hive Internship Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">M3Hive Internship</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">AI Engineer Intern Experience Certificate</h4>
+              <p class="cert-date">June 2026 – Sept 2026 &bull; Islamabad</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 5. NAVTTC AI Certificate -->
+        <div class="cert-card" data-cat="ai-ml" onclick="openCertModal('images/certificates/NAVTTC Artificial Intelligence (Machine Learning; Deep Learning; Communication).png', 'NAVTTC & UET Peshawar — Artificial Intelligence (ML, DL, Communication)')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/NAVTTC Artificial Intelligence (Machine Learning; Deep Learning; Communication).png" alt="NAVTTC AI Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">NAVTTC &bull; Grade A+</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Artificial Intelligence (ML, DL, Communication)</h4>
+              <p class="cert-date">3 Months &bull; UET Peshawar &bull; Jun 2025</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 6. IBM Computer Vision -->
+        <div class="cert-card" data-cat="ai-ml" onclick="openCertModal('images/certificates/Coursera_Introduction to Computer Vision and Image Processing.png', 'IBM & Coursera — Introduction to Computer Vision and Image Processing')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Coursera_Introduction to Computer Vision and Image Processing.png" alt="IBM Computer Vision Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">IBM &bull; Coursera</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Introduction to Computer Vision &amp; Image Processing</h4>
+              <p class="cert-date">IBM Coursera &bull; July 2026</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 7. Azure AI Fundamentals -->
+        <div class="cert-card" data-cat="ai-ml datascience" onclick="openCertModal('images/certificates/Microsoft Certified  Azure AI Fundamentals Credentials - mirajuddin-2209 _ Microsoft Learn.png', 'Microsoft Certified: Azure AI Fundamentals (AI-900)')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Microsoft Certified  Azure AI Fundamentals Credentials - mirajuddin-2209 _ Microsoft Learn.png" alt="Microsoft Azure AI Fundamentals" loading="lazy" />
+            <span class="cert-issuer-badge">Microsoft Certified</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Azure AI Fundamentals (AI-900)</h4>
+              <p class="cert-date">Microsoft Learn Verified &bull; July 2025</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 8. Coursera Prompt Design -->
+        <div class="cert-card" data-cat="ai-ml" onclick="openCertModal('images/certificates/Coursera_Design Prompts for Everyday Work Tasks.png', 'Coursera — Design Prompts for Everyday Work Tasks')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Coursera_Design Prompts for Everyday Work Tasks.png" alt="Coursera Prompt Design" loading="lazy" />
+            <span class="cert-issuer-badge">Coursera &bull; GenAI</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Design Prompts for Everyday Work Tasks</h4>
+              <p class="cert-date">Generative AI &bull; Coursera</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 9. Cisco Intro to Data Science -->
+        <div class="cert-card" data-cat="datascience" onclick="openCertModal('images/certificates/Cisco-Intro-to-Data-Science-Update20250925-31-lkdrnk.png', 'Cisco Networking Academy — Introduction to Data Science')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Cisco-Intro-to-Data-Science-Update20250925-31-lkdrnk.png" alt="Cisco Intro to Data Science" loading="lazy" />
+            <span class="cert-issuer-badge">Cisco Academy</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Introduction to Data Science</h4>
+              <p class="cert-date">Cisco Networking Academy &bull; Sep 2025</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 10. DataCamp Data Science for Business -->
+        <div class="cert-card" data-cat="datascience" onclick="openCertModal('images/certificates/datacamp-data-science-for-business-certificate.png', 'DataCamp — Data Science for Business')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/datacamp-data-science-for-business-certificate.png" alt="DataCamp Data Science for Business" loading="lazy" />
+            <span class="cert-issuer-badge">DataCamp</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Data Science for Business</h4>
+              <p class="cert-date">DataCamp &bull; Nov 2025</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 11. DataCamp Introduction to Python -->
+        <div class="cert-card" data-cat="datascience" onclick="openCertModal('images/certificates/datacamp-introduction-to-python-certificate.png', 'DataCamp — Introduction to Python')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/datacamp-introduction-to-python-certificate.png" alt="DataCamp Python" loading="lazy" />
+            <span class="cert-issuer-badge">DataCamp</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Introduction to Python</h4>
+              <p class="cert-date">DataCamp &bull; Nov 2025</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 12. DataCamp Introduction to SQL -->
+        <div class="cert-card" data-cat="datascience" onclick="openCertModal('images/certificates/datacamp-introduction-to-SQL-certificate.png', 'DataCamp — Introduction to SQL')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/datacamp-introduction-to-SQL-certificate.png" alt="DataCamp SQL" loading="lazy" />
+            <span class="cert-issuer-badge">DataCamp</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Introduction to SQL</h4>
+              <p class="cert-date">DataCamp &bull; Nov 2025</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 13. DataCamp Introduction to Excel -->
+        <div class="cert-card" data-cat="datascience" onclick="openCertModal('images/certificates/datacamp-Introduction-to-excel-certificate.png', 'DataCamp — Introduction to Excel')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/datacamp-Introduction-to-excel-certificate.png" alt="DataCamp Excel" loading="lazy" />
+            <span class="cert-issuer-badge">DataCamp</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Introduction to Excel</h4>
+              <p class="cert-date">DataCamp &bull; Nov 2025</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 14. Typing.com Proficiency -->
+        <div class="cert-card" data-cat="datascience" onclick="openCertModal('images/certificates/typing.com_certificate.png', 'Typing.com — Speed & Accuracy Proficiency')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/typing.com_certificate.png" alt="Typing.com Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">Typing.com</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Typing Speed &amp; Accuracy Proficiency</h4>
+              <p class="cert-date">Verified Typing Performance</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 15. École Polytechnique: How to Write and Publish a Scientific Paper -->
+        <div class="cert-card" data-cat="research-writing" onclick="openCertModal('images/certificates/Coursera_How to Write and Publish a Scientific Paper.png', 'École Polytechnique — How to Write and Publish a Scientific Paper')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Coursera_How to Write and Publish a Scientific Paper.png" alt="Scientific Paper Writing École Polytechnique" loading="lazy" />
+            <span class="cert-issuer-badge">École Polytechnique</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">How to Write and Publish a Scientific Paper</h4>
+              <p class="cert-date">École Polytechnique Coursera &bull; Sep 2026</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 16. Fred Hutchinson: Write Smarter with Overleaf and LaTeX -->
+        <div class="cert-card" data-cat="research-writing" onclick="openCertModal('images/certificates/Coursera_Write Smarter with Overleaf and LaTeX.png', 'Fred Hutchinson Cancer Center — Write Smarter with Overleaf and LaTeX')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Coursera_Write Smarter with Overleaf and LaTeX.png" alt="Overleaf and LaTeX Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">Fred Hutchinson</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Write Smarter with Overleaf and LaTeX</h4>
+              <p class="cert-date">Coursera &bull; Oct 2026</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 17. Training on Machine Learning Free Resources & Methodologies (ICS/IT) -->
+        <div class="cert-card" data-cat="activities research-writing" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in-One-Day Training on Machine Learning Free Resources and Methodologies.png', 'ICS/IT UAP — One-Day Training on Machine Learning Free Resources and Methodologies')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Co-Curricular Activitie Certificate participation-in-One-Day Training on Machine Learning Free Resources and Methodologies.png" alt="ML Free Resources Training" loading="lazy" />
+            <span class="cert-issuer-badge">ICS/IT UAP</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">ML Free Resources &amp; Research Methodologies</h4>
+              <p class="cert-date">ICS/IT The University of Agriculture Peshawar &bull; May 2026</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 18. TEDx Participation Certificate -->
+        <div class="cert-card" data-cat="activities" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in- TEDx.png', 'TEDx — Official Participation Certificate')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Co-Curricular Activitie Certificate participation-in- TEDx.png" alt="TEDx Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">TEDx Event</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">TEDx Official Participation Certificate</h4>
+              <p class="cert-date">TEDx &bull; April 2026</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 19. Session on AI and Cyber Security AWS Learning Club -->
+        <div class="cert-card" data-cat="activities" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in-Session_on_AI and Cyber Security AWS Learning Club UAP.png', 'AWS Learning Club UAP — AI and Cyber Security Session')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Co-Curricular Activitie Certificate participation-in-Session_on_AI and Cyber Security AWS Learning Club UAP.png" alt="AWS Learning Club Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">AWS Learning Club</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Session on AI and Cyber Security</h4>
+              <p class="cert-date">AWS Learning Club UAP &bull; April 2026</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 20. LetTech Ramazan Series Bootcamp -->
+        <div class="cert-card" data-cat="activities" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in-LetTech Ramazan Series 2026.png', 'LetTech Ramazan Series 2026 — 6-Part Intensive Tech Series')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Co-Curricular Activitie Certificate participation-in-LetTech Ramazan Series 2026.png" alt="LetTech Bootcamp" loading="lazy" />
+            <span class="cert-issuer-badge">LetTech Series</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">LetTech Ramazan Series 2026 (6-Part Tech Series)</h4>
+              <p class="cert-date">Entrepreneurship, AI Tools, IT Operations &bull; March 2026</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 21. Career Direction Seminar UAP -->
+        <div class="cert-card" data-cat="activities" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in-career-direction-uap.png', 'University of Agriculture Peshawar — Career Direction Seminar')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Co-Curricular Activitie Certificate participation-in-career-direction-uap.png" alt="Career Direction Seminar" loading="lazy" />
+            <span class="cert-issuer-badge">Career Seminar</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Career Direction Seminar &bull; UAP</h4>
+              <p class="cert-date">University of Agriculture Peshawar &bull; Nov 2025</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+        <!-- 22. Basic First Aid Training GHSS Barkhalozo -->
+        <div class="cert-card" data-cat="activities" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in-basic-first-aid-training-in-GHSS-barkhalozo.png', 'Basic First Aid Training — GHSS Barkhalozo')">
+          <div class="cert-thumb-wrap">
+            <img src="images/certificates/Co-Curricular Activitie Certificate participation-in-basic-first-aid-training-in-GHSS-barkhalozo.png" alt="First Aid Certificate" loading="lazy" />
+            <span class="cert-issuer-badge">First Aid</span>
+          </div>
+          <div class="cert-body">
+            <div>
+              <h4 class="cert-title">Basic First Aid &amp; Emergency Response Training</h4>
+              <p class="cert-date">GHSS Barkhalozo &bull; Life Saving Protocols</p>
+            </div>
+            <span class="cert-click-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       CO-CURRICULAR & LEADERSHIP ACTIVITIES
+  ══════════════════════════════════════════════════ -->
+  <section id="activities">
+    <div class="container">
+      <span class="section-label"><i class="fa-solid fa-users"></i> Beyond The Lab</span>
+      <h2 class="section-title">Leadership &amp; Events</h2>
+      <div class="divider"></div>
+
+      <div class="activities-grid">
+
+        <div class="act-card">
+          <div class="act-icon"><i class="fa-solid fa-microphone"></i></div>
+          <div>
+            <h4 class="act-title">TEDx Official Participation (April 2026)</h4>
+            <p class="act-desc">Engaged in multidisciplinary discourses on emerging technologies, community transformation, and ethical artificial intelligence.</p>
+            <span class="act-link" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in- TEDx.png', 'TEDx Participation Certificate')">
+              <i class="fa-solid fa-certificate"></i> View Certificate
+            </span>
+          </div>
+        </div>
+
+        <div class="act-card">
+          <div class="act-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div>
+            <h4 class="act-title">AWS Learning Club: AI &amp; Cyber Security (April 2026)</h4>
+            <p class="act-desc">Attended focused technical training on AI-driven cybersecurity threats, cloud vulnerability management, and defensive systems.</p>
+            <span class="act-link" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in-Session_on_AI and Cyber Security AWS Learning Club UAP.png', 'AWS Learning Club Certificate')">
+              <i class="fa-solid fa-certificate"></i> View Certificate
+            </span>
+          </div>
+        </div>
+
+        <div class="act-card">
+          <div class="act-icon"><i class="fa-solid fa-rocket"></i></div>
+          <div>
+            <h4 class="act-title">LetTech Ramazan Series 2026 (March 2026)</h4>
+            <p class="act-desc">Completed a 6-part tech series on entrepreneurship, AI tools for researchers, AI in IT operations, and SDGs.</p>
+            <span class="act-link" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in-LetTech Ramazan Series 2026.png', 'LetTech Series Certificate')">
+              <i class="fa-solid fa-certificate"></i> View Certificate
+            </span>
+          </div>
+        </div>
+
+        <div class="act-card">
+          <div class="act-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+          <div>
+            <h4 class="act-title">Community Emergency First Aid (GHSS Barkhalozo)</h4>
+            <p class="act-desc">Completed certified practical training in basic life support, emergency resuscitation, and trauma response.</p>
+            <span class="act-link" onclick="openCertModal('images/certificates/Co-Curricular Activitie Certificate participation-in-basic-first-aid-training-in-GHSS-barkhalozo.png', 'First Aid Certificate')">
+              <i class="fa-solid fa-certificate"></i> View Certificate
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       ACADEMIC REFERENCES & SUPERVISION
+  ══════════════════════════════════════════════════ -->
+  <section id="references">
+    <div class="container">
+      <span class="section-label"><i class="fa-solid fa-user-check"></i> Academic Endorsement</span>
+      <h2 class="section-title">Academic References</h2>
+      <div class="divider"></div>
+
+      <div class="ref-card">
+        <div class="ref-avatar">
+          <i class="fa-solid fa-user-graduate"></i>
+        </div>
+        <div>
+          <h3 class="ref-name">Dr. Abdullah Khan</h3>
+          <p class="ref-title">Associate Professor &bull; Academic Instructor &bull; Research Supervisor</p>
+          <p class="ref-inst">Institute of Computer Sciences &amp; Information Technology (ICS/IT), The University of Agriculture, Peshawar, Pakistan</p>
+          <p class="ref-details">
+            Supervised Miraj Ud Din's research in Computer Vision, Deep Learning, and Machine Learning since October 2025 across 3 journal papers. Instructor for Swarm Intelligence (6th Semester) and Computer Vision (7th Semester). Issued formal letter <strong>Ref. No. 040 (dated 02 Nov 2026)</strong> strongly recommending Miraj for master's research abroad.
+          </p>
+        </div>
+        <div class="ref-actions">
+          <a href="mailto:abdullah_khan@aup.edu.pk" class="btn btn-outline" style="padding:9px 18px; font-size:0.84rem;">
+            <i class="fa-solid fa-envelope"></i> abdullah_khan@aup.edu.pk
+          </a>
+          <button onclick="openCertModal('images/certificates/Miraj_Ud_Din_Supervisor_Recommendation_Letter.png', 'Supervisor Recommendation Letter — Dr. Abdullah Khan (Ref 040)')" class="btn btn-primary" style="padding:9px 18px; font-size:0.84rem;">
+            <i class="fa-solid fa-file-signature"></i> View Letter (Ref 040)
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       CONTACT SECTION
+  ══════════════════════════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+      <span class="section-label"><i class="fa-solid fa-paper-plane"></i> Direct Communication</span>
+      <h2 class="section-title">Contact &amp; Connect</h2>
+      <div class="divider"></div>
+
+      <div class="contact-grid">
+
+        <div>
+          <p style="color:var(--text-sub); line-height:1.8; margin-bottom:1.5rem;">
+            I welcome inquiries regarding <strong>Master's scholarship opportunities, laboratory research assistantships, collaborative publications</strong>, and technical discussions in Computer Vision and Applied Machine Learning.
+          </p>
+
+          <div class="contact-card-list">
+
+            <a href="mailto:mirajuddin1357@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="contact-lbl">Email Address</div>
+                <div class="contact-val">mirajuddin1357@gmail.com</div>
+              </div>
+            </a>
+
+            <a href="https://wa.me/923060213131" target="_blank" class="contact-item">
+              <div class="contact-icon" style="color:#25d366; background:rgba(37,211,102,0.12);"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <div class="contact-lbl">WhatsApp / Phone</div>
+                <div class="contact-val">+92 306 021 3131</div>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-icon" style="color:#07c160; background:rgba(7,193,96,0.12);"><i class="fa-brands fa-weixin"></i></div>
+              <div>
+                <div class="contact-lbl">WeChat ID</div>
+                <div class="contact-val">miraj-ud-din</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <div class="contact-lbl">Current Location</div>
+                <div class="contact-val">Peshawar, KPK, Pakistan</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div>
+          <p style="font-family:var(--font-head); font-weight:700; font-size:1.1rem; margin-bottom:1rem;">
+            Professional Profiles &amp; Repositories
+          </p>
+
+          <div class="social-wall">
+            <a href="https://github.com/mirajuddin1357" target="_blank" class="soc-tile">
+              <i class="fa-brands fa-github" style="color:#ffffff;"></i>
+              <div>
+                <div style="font-weight:700; font-size:0.9rem;">GitHub</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">@mirajuddin1357</div>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com/in/mirajuddin1357" target="_blank" class="soc-tile">
+              <i class="fa-brands fa-linkedin" style="color:#0a66c2;"></i>
+              <div>
+                <div style="font-weight:700; font-size:0.9rem;">LinkedIn</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">in/mirajuddin1357</div>
+              </div>
+            </a>
+
+            <a href="https://www.kaggle.com/mirajuddin1357" target="_blank" class="soc-tile">
+              <i class="fa-brands fa-kaggle" style="color:#20beff;"></i>
+              <div>
+                <div style="font-weight:700; font-size:0.9rem;">Kaggle</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">@mirajuddin1357</div>
+              </div>
+            </a>
+
+            <a href="downloads/Miraj_Ud_Din_Academic_CV.pdf" target="_blank" class="soc-tile">
+              <i class="fa-solid fa-file-pdf" style="color:#ff6b6b;"></i>
+              <div>
+                <div style="font-weight:700; font-size:0.9rem;">Academic CV</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">PDF Document</div>
+              </div>
+            </a>
+          </div>
+
+          <div style="margin-top:2rem; padding:1.5rem; background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius-md);">
+            <div style="font-weight:700; font-size:0.95rem; margin-bottom:0.4rem; color:var(--accent-1);">
+              <i class="fa-solid fa-graduation-cap"></i> Note for Scholarship Committees
+            </div>
+            <p style="font-size:0.84rem; color:var(--text-sub); line-height:1.6;">
+              Official degree certificates, transcripts, supervisor reference letters, and research preprints can be provided immediately in official sealed or digital formats upon request.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-logo">Miraj Ud Din</div>
+    <p>Artificial Intelligence Researcher &bull; Computer Vision &bull; Machine Learning</p>
+    <p style="margin-top:0.4rem;">Peshawar, Khyber Pakhtunkhwa, Pakistan</p>
+    <p style="margin-top:1.2rem; font-size:0.8rem; color:var(--text-muted);">
+      &copy; <span id="year"></span> Miraj Ud Din. All academic &amp; research rights reserved.
+    </p>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button id="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ══════════════════════════════════════════════════
+       CERTIFICATE LIGHTBOX MODAL
+  ══════════════════════════════════════════════════ -->
+  <div id="cert-modal" role="dialog" aria-modal="true">
+    <div class="modal-content-wrap">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-title">Certificate Preview</h3>
+        <button class="modal-close-btn" onclick="closeCertModal()" aria-label="Close modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-img-container">
+        <img id="modal-img" src="" alt="Certificate" />
+      </div>
+      <div class="modal-footer">
+        <span style="font-size:0.84rem; color:var(--text-sub);" id="modal-desc">Official Document</span>
+        <a id="modal-open-link" href="" target="_blank" class="btn btn-primary" style="padding:7px 18px; font-size:0.8rem;">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Open High-Res in New Tab
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       JAVASCRIPT
+  ══════════════════════════════════════════════════ -->
+  <script>
+  // 1. Current Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // 2. Custom Cursor
+  const dot = document.getElementById('cursor-dot');
+  const ring = document.getElementById('cursor-ring');
+  let mx = -100, my = -100, rx = -100, ry = -100;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX;
+    my = e.clientY;
+  });
+
+  function animateCursor() {
+    dot.style.left = mx + 'px';
+    dot.style.top = my + 'px';
+    rx += (mx - rx) * 0.15;
+    ry += (my - ry) * 0.15;
+    ring.style.left = rx + 'px';
+    ring.style.top = ry + 'px';
+    requestAnimationFrame(animateCursor);
+  }
+  animateCursor();
+
+  // 3. Background Neural Canvas
+  (function() {
+    const canvas = document.getElementById('neural-canvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let W, H, nodes = [];
+
+    function Node() {
+      this.x = Math.random() * W;
+      this.y = Math.random() * H;
+      this.vx = (Math.random() - 0.5) * 0.35;
+      this.vy = (Math.random() - 0.5) * 0.35;
+      this.r = Math.random() * 2 + 1;
+      const hues = [174, 270, 0, 48];
+      this.hue = hues[Math.floor(Math.random() * hues.length)];
+    }
+    Node.prototype.update = function() {
+      this.x += this.vx;
+      this.y += this.vy;
+      if (this.x < 0 || this.x > W) this.vx *= -1;
+      if (this.y < 0 || this.y > H) this.vy *= -1;
+    };
+
+    function init() {
+      W = canvas.width = window.innerWidth;
+      H = canvas.height = window.innerHeight;
+      const count = Math.min(Math.floor(W * H / 16000), 75);
+      nodes = Array.from({ length: count }, () => new Node());
+    }
+
+    const CONNECT_DIST = 150;
+    function draw() {
+      ctx.clearRect(0, 0, W, H);
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const dx = nodes[i].x - nodes[j].x;
+          const dy = nodes[i].y - nodes[j].y;
+          const d = Math.sqrt(dx * dx + dy * dy);
+          if (d < CONNECT_DIST) {
+            const alpha = (1 - d / CONNECT_DIST) * 0.45;
+            ctx.beginPath();
+            ctx.moveTo(nodes[i].x, nodes[i].y);
+            ctx.lineTo(nodes[j].x, nodes[j].y);
+            ctx.strokeStyle = `hsla(${nodes[i].hue},80%,65%,${alpha})`;
+            ctx.lineWidth = 0.7;
+            ctx.stroke();
+          }
+        }
+      }
+      nodes.forEach(n => {
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+        ctx.fillStyle = `hsl(${n.hue},90%,70%)`;
+        ctx.fill();
+        n.update();
+      });
+      requestAnimationFrame(draw);
+    }
+    init();
+    draw();
+    window.addEventListener('resize', init);
+  })();
+
+  // 4. Dark / Light Theme Toggle
+  const html = document.documentElement;
+  const themeBtn = document.getElementById('theme-toggle');
+  const themeIcon = document.getElementById('theme-icon');
+  const savedTheme = localStorage.getItem('theme') || 'dark';
+  html.setAttribute('data-theme', savedTheme);
+  themeIcon.className = savedTheme === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+
+  themeBtn.addEventListener('click', () => {
+    const cur = html.getAttribute('data-theme');
+    const nxt = cur === 'dark' ? 'light' : 'dark';
+    html.setAttribute('data-theme', nxt);
+    localStorage.setItem('theme', nxt);
+    themeIcon.className = nxt === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+  });
+
+  // 5. Mobile Hamburger
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  hamburger.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+  });
+  function closeMobile() {
+    mobileMenu.classList.remove('open');
+  }
+
+  // 6. Scroll-to-Top Button
+  const scrollTopBtn = document.getElementById('scroll-top');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 400) {
+      scrollTopBtn.classList.add('show');
+    } else {
+      scrollTopBtn.classList.remove('show');
+    }
+  });
+  scrollTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 7. Active Nav Links Highlighting
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(sec => {
+      const secTop = sec.offsetTop - 120;
+      if (window.scrollY >= secTop) {
+        current = sec.getAttribute('id');
+      }
+    });
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${current}`) {
+        link.classList.add('active');
+      }
+    });
+  });
+
+  // 8. Skill Bar Animation
+  const skillFills = document.querySelectorAll('.skill-fill');
+  const skillObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const w = e.target.getAttribute('data-width');
+        e.target.style.width = w + '%';
+        skillObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.2 });
+  skillFills.forEach(f => skillObserver.observe(f));
+
+  // 9. Certificate Filter Tabs
+  function filterCerts(cat) {
+    const buttons = document.querySelectorAll('.cert-filter-btn');
+    buttons.forEach(b => b.classList.remove('active'));
+    event.target.classList.add('active');
+
+    const cards = document.querySelectorAll('#certs-container .cert-card');
+    cards.forEach(card => {
+      const cardCats = card.getAttribute('data-cat') || '';
+      if (cat === 'all' || cardCats.includes(cat)) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // 10. Certificate Modal / Lightbox
+  const certModal = document.getElementById('cert-modal');
+  const modalImg = document.getElementById('modal-img');
+  const modalTitle = document.getElementById('modal-title');
+  const modalDesc = document.getElementById('modal-desc');
+  const modalOpenLink = document.getElementById('modal-open-link');
+
+  function openCertModal(imgSrc, titleText) {
+    modalImg.src = imgSrc;
+    modalTitle.textContent = titleText || 'Certificate Preview';
+    modalDesc.textContent = titleText || '';
+    modalOpenLink.href = imgSrc;
+    certModal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeCertModal() {
+    certModal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  certModal.addEventListener('click', (e) => {
+    if (e.target === certModal) {
+      closeCertModal();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && certModal.classList.contains('open')) {
+      closeCertModal();
+    }
+  });
+  </script>
+
+</body>
+</html>
